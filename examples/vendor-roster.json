@@ -1,0 +1,13 @@
+{
+  "asOfDate": "2026-12-27",
+  "warningWindowDays": 30,
+  "requiredGlEachOccurrenceUsd": 1000000,
+  "backupWithholdingPct": 24,
+  "subcontractors": [
+    { "name": "Apex Electrical LLC", "trade": "Electrical", "glLimitUsd": 2000000, "glExpiry": "2027-04-15", "wcExpiry": "2027-03-20", "additionalInsured": true, "waiverOfSubrogation": true, "w9OnFile": true, "tinVerified": true, "pendingInvoiceUsd": 18500 },
+    { "name": "BlueRidge Roofing Co", "trade": "Roofing", "glLimitUsd": 1000000, "glExpiry": "2026-12-18", "wcExpiry": "2027-02-01", "additionalInsured": true, "waiverOfSubrogation": true, "w9OnFile": true, "tinVerified": true, "pendingInvoiceUsd": 12400 },
+    { "name": "Cedar HVAC Services", "trade": "HVAC", "glLimitUsd": 1000000, "glExpiry": "2027-01-12", "wcExpiry": "2027-01-10", "additionalInsured": true, "waiverOfSubrogation": false, "w9OnFile": true, "tinVerified": true, "pendingInvoiceUsd": 9200 },
+    { "name": "Delta Concrete & Slab", "trade": "Concrete", "glLimitUsd": 500000, "glExpiry": "2027-05-01", "wcExpiry": "2027-05-01", "additionalInsured": false, "waiverOfSubrogation": false, "w9OnFile": false, "tinVerified": false, "pendingInvoiceUsd": 15000 },
+    { "name": "Evergreen Plumbing Inc", "trade": "Plumbing", "glLimitUsd": 1000000, "glExpiry": "2027-06-30", "wcExpiry": "2027-06-30", "additionalInsured": true, "waiverOfSubrogation": true, "w9OnFile": true, "tinVerified": false, "pendingInvoiceUsd": 6800 }
+  ]
+}

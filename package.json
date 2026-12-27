@@ -1,0 +1,34 @@
+{
+  "name": "subcontractor-coi-tracker-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI for tracking subcontractor Certificate of Insurance (GL/WC/Auto) expiration dates, policy limits, additional insured endorsements, and W-9/1099 payment holds.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "subcontractor-coi-tracker-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "construction",
+    "subcontractor",
+    "coi",
+    "insurance-compliance",
+    "w9",
+    "1099-nec",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/subcontractor-coi-tracker/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/subcontractor-coi-tracker-cli.git"
+  },
+  "dependencies": {}
+}
